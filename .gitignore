@@ -32,3 +32,7 @@ build_*.*
 *.zip
 resource/*_old/
 *.bat
+.gitignore
+.gitattributes
+resource/delete.fs
+/script_env.txt
