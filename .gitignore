@@ -13,3 +13,22 @@
 /tracy-profiler.exe
 
 /steam_appid.txt
+steam
+save
+
+build_*.*
+
+!resource/*.png
+*.png
+*.txt
+*.aseprite
+
+*.png~
+*.kra
+*.kra~
+!Readme.md
+*.md
+*.pdf
+*.zip
+resource/*_old/
+*.bat

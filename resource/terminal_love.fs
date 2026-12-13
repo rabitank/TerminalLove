@@ -16,6 +16,7 @@ bgm.set "resource/bgm/peaceful_intro.ogg" fade_in 1.0
 text "观看媒体内容是现代社会每个人都会做的事情。"
 
 #
+achievement "1chapter"
 text "小说 动漫 短视频 或者社交媒体"
 
 #

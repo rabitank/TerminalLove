@@ -1,0 +1,6 @@
+# Shell scripts and package templates must be LF, otherwise bash/makepkg break on Linux.
+*.sh text eol=lf
+*.ps1 text eol=crlf
+PKGBUILD text eol=lf
+PKGBUILD_* text eol=lf
+*.in text eol=lf
