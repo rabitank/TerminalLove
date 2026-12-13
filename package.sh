@@ -39,6 +39,8 @@ unzip -qo "${TMPDIR}/wgpu.zip" -d "${TMPDIR}/wgpu"
 cp "${TMPDIR}/tmj/tmj_terminal" tmj
 cp "${TMPDIR}/wgpu/tmj_wgpu" tmj_gui
 cp "${TMPDIR}/tmj/LICENSE" engine_license.txt
+# Steam runtime library shipped with the engine zip; keep it beside the binary.
+cp "${TMPDIR}/tmj/libsteam_api.so" libsteam_api.so 2>/dev/null || true
 rm -rf "$TMPDIR"
 
 echo "==> Assembling ${PACKAGE_NAME}..."
@@ -47,6 +49,9 @@ mkdir -p "${STAGING}/resource" "${STAGING}/save"
 
 cp tmj tmj_gui "${STAGING}/"
 chmod +x "${STAGING}/tmj" "${STAGING}/tmj_gui"
+if [[ -f libsteam_api.so ]]; then
+    cp libsteam_api.so "${STAGING}/"
+fi
 
 cp run.sh "${STAGING}/"
 chmod +x "${STAGING}/run.sh"
@@ -70,6 +75,6 @@ zip -r "../target/artifacts/${PACKAGE_NAME}.zip" "${PACKAGE_NAME}"
 cd ..
 
 rm -rf staging
-rm -f tmj tmj_gui engine_license.txt
+rm -f tmj tmj_gui engine_license.txt libsteam_api.so
 
 echo "==> Built target/artifacts/${PACKAGE_NAME}.zip"

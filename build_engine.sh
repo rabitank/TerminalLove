@@ -52,4 +52,14 @@ if [[ $success -eq 0 ]]; then
     exit 1
 fi
 
+# Steam 的运行时库必须和可执行文件放在同一目录（Linux 侧二进制带 $ORIGIN rpath）。
+for lib in libsteam_api.so steam_api64.dll; do
+    found="$(find "$ENGINE_DIR/target/release/build" \
+        -path "*/steamworks-sys*/out/$lib" -print -quit 2>/dev/null || true)"
+    if [[ -n "$found" ]]; then
+        cp "$found" "$SCRIPT_DIR/"
+        echo "✅ $lib"
+    fi
+done
+
 echo "🎉 完成！产物已输出至: $SCRIPT_DIR"
