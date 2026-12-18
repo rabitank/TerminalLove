@@ -19,9 +19,7 @@ save
 build_*.*
 
 !resource/*.png
-*.png
 *.txt
-*.aseprite
 
 *.png~
 *.kra

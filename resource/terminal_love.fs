@@ -583,7 +583,7 @@ bgm.stop
 text …………
 
 #
-text 我问了什么。
+text 什么？？
 
 #
 fc.say 一个人在家附近上完初中后要升学，我家离这里有点过于远了，就把房子卖了，在这里租房。
@@ -2058,7 +2058,7 @@ fc.say 我说，成人内容是这种意思吗？
 text 啊不过我说的解题放松只局限理科哦，语文这种文化科目依然写起来依然折磨。
 
 #
-set fc.face normal
+fc.to_face normal
 fc.say 做题区思维……
 
 #
@@ -2080,23 +2080,34 @@ text …
 
 #
 bgm.set "resource/bgm/Dark_blue_night.mp3" fade_in 2.0 0.8
-layer_image.set "resource/hover/lay_on_floor.png"
-layer_image.x = 20
-layer_image.y = 5
-layer_image.w = 203
-layer_image.h = 57
+layer_image.set "resource/cg/lay_on_floor.png"
+layer_image.x = 27
+layer_image.y = 4
+layer_image.w = 207
+layer_image.h = 56
 layer_image.show
 text 夏界和我做了两个小时的暑假习题，此时我们正躺在地上放空大脑。
 
+
+#
+text ……
+
 #
 once fc.face soft_smile
-fc.say 呐，你有考虑过培养什么兴趣爱好吗？
+fc.say 虽然说你是做题区……
 
 #
-mc.say 有的哦，我尝试过画画和写小说还有文艺评论。
+fc.say 你有什么兴趣爱好吗？ -> wait 1.0 -> fc.to_face however -> fc.sadd 我好像从来没见过你干别的事情。。
 
 #
-fc.say 真是标准的家里蹲学生爱好啊。所以有作品吗？
+mc.say 有的哦，我尝试过画画和写小说…………还有文艺评论。
+
+#
+once fc.face oops
+fc.say 居然？
+
+#
+fc.say 不过，真是标准的家里蹲学生爱好啊。 -> wait 1.0 -> fc.to_face normal -> fc.sadd 有作品吗？
 
 #
 once mc.face sad
@@ -2123,16 +2134,16 @@ fc.say 听起来是抖M。
 
 #
 once mc.face angry
-mc.say 给我换个好听点的词！-> wait 1.0 -> set mc.face normal -> mc.sadd ……被动牙膏型人格，什么的？
+mc.say 给我换个好听点的词！-> wait 1.0 -> set mc.face normal -> mc.sadd ……被动型人格，INTP什么的？
 
 #
-fc.to_face angry
+fc.to_face however
 fc.say 你有察觉到自己很别扭吗？自己的兴趣爱好也要这样纠结。
 
 #
 once mc.face yansu
 fc.to_face normal
-mc.say 我也不想有这样别扭的想法的……信我。
+mc.say 我也不想有这样别扭的想法的……真的。
 
 #
 mc.say 要是万事万物都像我们高中一样就好了，道路只有一条。
@@ -2887,7 +2898,7 @@ text 好好好是我不懂事了。
 mc.say 好多菜，吃得完吗。
 
 #
-once bxy.face soft_smile
+once bxy.face haha 
 bxy.say 大部分都是夏界做的哦。
 
 #
