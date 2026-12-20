@@ -1,0 +1,11 @@
+{
+  "app": 5845400,
+  "achievements": [
+    {
+      "api_name": "ACH_TEST",
+      "name": "Test Achievement",
+      "description": "Verify Steam achievements and the overlay notification.",
+      "hidden": false
+    }
+  ]
+}

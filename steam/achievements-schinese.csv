@@ -1,0 +1,3 @@
+api_name,field,english,schinese
+ACH_TEST,name,Test Achievement,测试成就
+ACH_TEST,description,Verify Steam achievements and the overlay notification.,验证 Steam 成就与弹窗。

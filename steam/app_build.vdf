@@ -1,0 +1,56 @@
+"AppBuild"
+{
+    "AppID" "5845400"
+    "Desc" "TerminalLove testing build"
+    "BuildOutput" "./output/"
+    "ContentRoot" "."
+
+    "Depots"
+    {
+        // --- 共享 Depot：资源与配置 ---
+        "5845401"
+        {
+            "FileMapping"
+            {
+                "LocalPath" "resource/*"
+                "DepotPath" "resource"
+                "recursive" "1"
+            }
+            "FileMapping"
+            {
+                "LocalPath" "*.toml"
+                "DepotPath" "."
+            }
+            "FileMapping"
+            {
+                "LocalPath" "README.md"
+                "DepotPath" "."
+            }
+            "FileMapping"
+            {
+                "LocalPath" "LICENSE"
+                "DepotPath" "."
+            }
+        }
+
+        // --- Windows Depot ---
+        "5845402"
+        {
+            "FileMapping"
+            {
+                "LocalPath" "windows/*"
+                "DepotPath" "."
+            }
+        }
+
+        // --- Linux Depot ---
+        "5845403"
+        {
+            "FileMapping"
+            {
+                "LocalPath" "linux/*"
+                "DepotPath" "."
+            }
+        }
+    }
+}

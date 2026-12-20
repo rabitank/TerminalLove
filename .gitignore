@@ -34,3 +34,6 @@ resource/*_old/
 .gitattributes
 resource/delete.fs
 /script_env.txt
+/resource/bg/jimeng-2026-05-27-7012-帮我把里面的乘客变成半透明的黑色人影.png
+
+/windows/
