@@ -16,7 +16,6 @@ bgm.set "resource/bgm/peaceful_intro.ogg" fade_in 1.0
 text "观看媒体内容是现代社会每个人都会做的事情。"
 
 #3
-achievement "1chapter"
 text "小说 动漫 短视频 或者社交媒体"
 
 #4
@@ -3317,6 +3316,7 @@ text ……
 
 #974
 text …… 
+achievement "1chapter"
 next 1000
 
 #1000
@@ -4471,6 +4471,7 @@ mc.say 抱歉，不行。
 
 #1324
 voice "resource/voice/erming.ogg" // 耳鸣声
+achievement "2chapter"
 xm.to_face oops
 text 头好痛，还有耳鸣。
 
@@ -6180,6 +6181,7 @@ once mc.face huangzhang
 mc.say 所以我觉得，表白，失败了。
 
 #2294
+achievement "3chapter"
 voice "resource/voice/erming.ogg"
 bg.trans_to "" 1.0
 bxy.fade_out
@@ -9421,6 +9423,7 @@ text ……
 text …
 
 #3836
+achievement "4chapter"
 text 你还在吗？希望对你来说也是如此呢。
 
 #3837
